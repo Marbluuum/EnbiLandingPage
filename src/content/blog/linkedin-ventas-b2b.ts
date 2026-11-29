@@ -7,6 +7,7 @@ export const linkedinVentasB2b: Post = {
     "Cómo usar LinkedIn para conseguir clientes B2B: perfil del fundador, contenido que genera autoridad, prospección con mensajes que no suenan a venta y cómo medir resultados.",
   category: "Prospección",
   date: "2026-11-09",
+  updated: "2026-11-29",
   readingMinutes: 7,
   answer:
     "Para vender B2B en LinkedIn, una empresa de tecnología necesita tres cosas: un perfil del fundador o del equipo comercial orientado al cliente, publicaciones regulares que muestren experiencia real (casos, aprendizajes, opiniones del sector) y una prospección ordenada que conecte con decisores del cliente ideal, empiece conversaciones sin vender en el primer mensaje y lleve a una reunión solo cuando hay interés.",
@@ -64,6 +65,10 @@ export const linkedinVentasB2b: Post = {
         "Cuando acepte, iniciá una conversación sobre su contexto o un desafío común del sector.",
         "Proponé una reunión solo cuando haya un interés claro.",
       ],
+    },
+    {
+      type: "links",
+      items: [{ href: "/blog/como-vender-por-linkedin", label: "Cómo vender por LinkedIn paso a paso, con ejemplos de mensajes" }],
     },
     { type: "h2", text: "4. Combiná LinkedIn con otros canales" },
     {
