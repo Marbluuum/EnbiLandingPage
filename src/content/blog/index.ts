@@ -21,6 +21,7 @@ import { nearshoreEstadosUnidosEspana } from "./nearshore-estados-unidos-espana"
 import { prescriptoresSaas } from "./prescriptores-saas";
 import { prospeccionB2bConIa } from "./prospeccion-b2b-con-ia";
 import { queEsMarketingB2b } from "./que-es-marketing-b2b";
+import { queEsSoftwareB2b } from "./que-es-software-b2b";
 import { queEsUnCrm } from "./que-es-un-crm";
 import { seoEmpresasSoftware } from "./seo-empresas-software";
 import { seoSoftwareFactories } from "./seo-software-factories";
@@ -42,6 +43,7 @@ export const newPosts: Post[] = [
   accountBasedMarketing,
   metricasMarketingB2b,
   // Generación de leads, prospección y ventas
+  queEsSoftwareB2b,
   venderPorLinkedin,
   venderSoftwarePymes,
   costoRoiGeneracionLeads,

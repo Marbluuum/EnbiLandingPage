@@ -7,7 +7,7 @@ export const venderSoftwareEmpresas: Post = {
     "Cómo vender software a empresas paso a paso: cliente ideal, propuesta de valor en términos de negocio, prospección, demos, propuestas, objeciones y cierre en ventas B2B de software y SaaS.",
   category: "Estrategia comercial",
   date: "2026-11-14",
-  updated: "2026-11-29",
+  updated: "2026-12-03",
   readingMinutes: 10,
   answer:
     "Para vender software a empresas hay que dejar de vender funciones y vender resultados: elegir un tipo de empresa concreto, entender qué problema le cuesta dinero, llegar a sus decisores con prospección directa y contenido, mostrar el valor con demos o diagnósticos adaptados a su caso, presentar propuestas claras con alcance y retorno, y acompañar un proceso de compra en el que participan varias personas y que suele llevar semanas o meses.",
@@ -26,6 +26,10 @@ export const venderSoftwareEmpresas: Post = {
     {
       type: "p",
       text: "Esta guía aplica tanto a una empresa SaaS que vende licencias como a una software factory o una consultora IT que vende proyectos.",
+    },
+    {
+      type: "links",
+      items: [{ href: "/blog/que-es-un-software-b2b", label: "Qué es un software B2B: definición, ejemplos y tipos" }],
     },
     { type: "h2", text: "1. Elegí a qué empresas venderles" },
     {
