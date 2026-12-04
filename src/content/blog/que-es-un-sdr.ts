@@ -2,7 +2,7 @@ import type { Post } from "../posts";
 
 export const queEsUnSdr: Post = {
   slug: "que-es-un-sdr",
-  title: "Qué es un SDR (Sales Development Representative): funciones, métricas y diferencia con un BDR y un AE",
+  title: "Qué es un SDR en ventas: funciones, métricas y diferencia con un BDR",
   description:
     "Qué es un SDR y qué hace en ventas B2B: funciones del día a día, habilidades, métricas, diferencia entre SDR, BDR y Account Executive, y cuándo conviene tener SDRs propios o tercerizar la prospección.",
   category: "Prospección",
