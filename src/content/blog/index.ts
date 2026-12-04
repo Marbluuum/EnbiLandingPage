@@ -23,6 +23,7 @@ import { prospeccionB2bConIa } from "./prospeccion-b2b-con-ia";
 import { queEsMarketingB2b } from "./que-es-marketing-b2b";
 import { queEsSoftwareB2b } from "./que-es-software-b2b";
 import { queEsUnCrm } from "./que-es-un-crm";
+import { queEsUnSdr } from "./que-es-un-sdr";
 import { seoEmpresasSoftware } from "./seo-empresas-software";
 import { seoSoftwareFactories } from "./seo-software-factories";
 import { venderSoftwareEmpresas } from "./vender-software-empresas";
@@ -43,6 +44,7 @@ export const newPosts: Post[] = [
   accountBasedMarketing,
   metricasMarketingB2b,
   // Generación de leads, prospección y ventas
+  queEsUnSdr,
   queEsSoftwareB2b,
   venderPorLinkedin,
   venderSoftwarePymes,

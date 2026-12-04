@@ -7,6 +7,7 @@ export const agenciaVsSdr: Post = {
     "Comparativa entre contratar una agencia de generación de leads B2B y armar un equipo SDR interno: costos, tiempos, control, riesgos y cuándo conviene cada opción.",
   category: "Estrategia comercial",
   date: "2026-11-09",
+  updated: "2026-12-04",
   readingMinutes: 7,
   answer:
     "Una agencia de generación de leads conviene cuando necesitás reuniones calificadas rápido, sin experiencia interna en prospección ni tiempo para contratar y formar SDRs: aporta proceso, herramientas y equipo desde el primer mes. Un equipo SDR interno conviene cuando ya tenés un proceso comercial probado, volumen para justificar varios puestos y alguien que los lidere. Muchas empresas empiezan con una agencia y después internalizan.",
@@ -26,6 +27,10 @@ export const agenciaVsSdr: Post = {
     {
       type: "p",
       text: "Un SDR (Sales Development Representative) es la persona que prospecta: investiga cuentas, contacta decisores, conversa, califica el interés y agenda reuniones para el equipo que cierra. Es el primer eslabón del proceso comercial B2B.",
+    },
+    {
+      type: "links",
+      items: [{ href: "/blog/que-es-un-sdr", label: "Qué es un SDR: funciones, métricas y diferencia con un BDR" }],
     },
     { type: "h2", text: "Equipo SDR interno: ventajas y desafíos" },
     {
