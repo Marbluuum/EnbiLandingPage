@@ -7,6 +7,7 @@ export const prospeccionB2bConIa: Post = {
     "Cómo usar inteligencia artificial en la prospección B2B y la generación de leads: investigación de cuentas, personalización, secuencias, calificación y los límites de la IA en ventas para empresas de tecnología.",
   category: "Prospección",
   date: "2026-11-14",
+  updated: "2026-12-08",
   readingMinutes: 9,
   answer:
     "La IA en la prospección B2B sirve para hacer más rápido y a mayor escala el trabajo repetitivo: armar y enriquecer listas, investigar cuentas, detectar señales de compra, redactar borradores personalizados, ordenar respuestas y resumir conversaciones en el CRM. Lo que no conviene delegar es el criterio: elegir el cliente ideal, decidir el mensaje, conversar con el prospecto y calificar la oportunidad. Los mejores resultados salen de combinar IA con personas.",
@@ -118,8 +119,11 @@ export const prospeccionB2bConIa: Post = {
     },
     {
       type: "links",
-      title: "Servicio relacionado",
-      items: [{ href: "/servicios/generacion-de-leads-b2b", label: "Generación de leads B2B para empresas de tecnología" }],
+      title: "Seguí leyendo",
+      items: [
+        { href: "/blog/ia-en-marketing-inbound", label: "IA en el marketing inbound B2B: la otra mitad" },
+        { href: "/servicios/generacion-de-leads-b2b", label: "Generación de leads B2B para empresas de tecnología" },
+      ],
     },
   ],
   faqs: [
