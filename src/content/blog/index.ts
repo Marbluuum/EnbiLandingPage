@@ -11,6 +11,7 @@ import { coldEmailB2b } from "./cold-email-b2b";
 import { comoHacerProspeccion } from "./como-hacer-prospeccion";
 import { convertirUsuariosClientesSaas } from "./convertir-usuarios-clientes-saas";
 import { costoRoiGeneracionLeads } from "./costo-roi-generacion-leads";
+import { embudoDeVentasB2b } from "./embudo-de-ventas-b2b";
 import { estrategiaContenidosB2b } from "./estrategia-contenidos-b2b";
 import { iaMarketingInbound } from "./ia-marketing-inbound";
 import { generacionDeLeadsB2b } from "./generacion-de-leads-b2b";
@@ -46,6 +47,7 @@ export const newPosts: Post[] = [
   accountBasedMarketing,
   metricasMarketingB2b,
   // Generación de leads, prospección y ventas
+  embudoDeVentasB2b,
   queEsUnSdr,
   queEsSoftwareB2b,
   venderPorLinkedin,
