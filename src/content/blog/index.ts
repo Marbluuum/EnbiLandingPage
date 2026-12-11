@@ -15,6 +15,7 @@ import { embudoDeVentasB2b } from "./embudo-de-ventas-b2b";
 import { estrategiaContenidosB2b } from "./estrategia-contenidos-b2b";
 import { iaMarketingInbound } from "./ia-marketing-inbound";
 import { generacionDeLeadsB2b } from "./generacion-de-leads-b2b";
+import { inboundVsOutbound } from "./inbound-vs-outbound";
 import { linkedinVentasB2b } from "./linkedin-ventas-b2b";
 import { marketingEmpresasTecnologia } from "./marketing-empresas-tecnologia";
 import { marketingSoftwareFactories } from "./marketing-software-factories";
@@ -36,6 +37,7 @@ import { venderSoftwarePymes } from "./vender-software-pymes";
 /** Articles kept one per file (the original three live in posts.ts). */
 export const newPosts: Post[] = [
   // Marketing para empresas de tecnología (topic cluster: pillar + supporting guides)
+  inboundVsOutbound,
   iaMarketingInbound,
   seoSoftwareFactories,
   queEsMarketingB2b,

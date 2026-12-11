@@ -7,7 +7,7 @@ export const generacionDeLeadsB2b: Post = {
     "Guía completa de generación de leads B2B para empresas de tecnología: qué es un lead calificado, los canales que funcionan, cómo armar el proceso y qué métricas seguir.",
   category: "Generación de leads",
   date: "2026-11-09",
-  updated: "2026-12-09",
+  updated: "2026-12-11",
   readingMinutes: 9,
   answer:
     "La generación de leads B2B es el proceso de identificar y atraer empresas que pueden comprar tu producto o servicio, y convertirlas en conversaciones comerciales con decisores. Combina un cliente ideal bien definido, canales outbound (email, LinkedIn, teléfono) e inbound (contenido, SEO, anuncios), calificación de oportunidades y medición de cada etapa del embudo.",
@@ -91,6 +91,10 @@ export const generacionDeLeadsB2b: Post = {
     {
       type: "p",
       text: "El outbound —contactar de forma proactiva a empresas elegidas— da resultados más rápidos y previsibles, porque vos decidís a quién hablarle. El inbound —que te encuentren por contenido, SEO o anuncios— tarda más en arrancar pero baja el costo por lead con el tiempo. Para la mayoría de las empresas de tecnología, lo más efectivo es combinarlos: outbound para generar reuniones desde el primer mes e inbound para construir autoridad y sostener el crecimiento.",
+    },
+    {
+      type: "links",
+      items: [{ href: "/blog/inbound-vs-outbound-b2b", label: "Inbound vs. outbound en B2B: diferencias y cuál conviene" }],
     },
     { type: "h2", text: "Qué métricas seguir" },
     {
