@@ -7,7 +7,7 @@ export const venderSoftwareEmpresas: Post = {
     "Cómo vender software a empresas paso a paso: cliente ideal, propuesta de valor en términos de negocio, prospección, demos, propuestas, objeciones y cierre en ventas B2B de software y SaaS.",
   category: "Estrategia comercial",
   date: "2026-11-14",
-  updated: "2026-12-03",
+  updated: "2026-12-12",
   readingMinutes: 10,
   answer:
     "Para vender software a empresas hay que dejar de vender funciones y vender resultados: elegir un tipo de empresa concreto, entender qué problema le cuesta dinero, llegar a sus decisores con prospección directa y contenido, mostrar el valor con demos o diagnósticos adaptados a su caso, presentar propuestas claras con alcance y retorno, y acompañar un proceso de compra en el que participan varias personas y que suele llevar semanas o meses.",
@@ -119,6 +119,10 @@ export const venderSoftwareEmpresas: Post = {
         "“Ya tenemos un proveedor”: preguntá qué cambiarían de la solución actual.",
         "“Me da miedo el cambio”: proponé una implementación por etapas o un piloto acotado.",
       ],
+    },
+    {
+      type: "links",
+      items: [{ href: "/blog/manejo-de-objeciones-en-ventas-b2b", label: "Manejo de objeciones en ventas B2B: método y respuestas" }],
     },
     { type: "h2", text: "9. Cierre y después del cierre" },
     {
