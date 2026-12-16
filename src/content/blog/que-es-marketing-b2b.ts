@@ -7,6 +7,7 @@ export const queEsMarketingB2b: Post = {
     "Qué es el marketing B2B, en qué se diferencia del B2C, cómo es el proceso de compra entre empresas, las estrategias que funcionan y ejemplos concretos para empresas de software, SaaS y consultoras IT.",
   category: "Marketing B2B",
   date: "2026-11-17",
+  updated: "2026-12-16",
   readingMinutes: 8,
   answer:
     "El marketing B2B (business to business) es el marketing que hace una empresa para venderle a otras empresas. A diferencia del B2C, que le vende a consumidores, en el B2B compran varias personas en conjunto, las decisiones son más racionales, los ciclos de venta son largos y la relación dura años. Por eso se apoya en el posicionamiento, el contenido experto, el SEO, LinkedIn, la prospección directa y la medición en oportunidades de venta.",
@@ -123,6 +124,10 @@ export const queEsMarketingB2b: Post = {
         "Esperar resultados en semanas de canales que tardan meses, como el SEO.",
         "No coordinar marketing y ventas: generar contactos que nadie sigue.",
       ],
+    },
+    {
+      type: "links",
+      items: [{ href: "/blog/propuesta-de-valor-b2b", label: "Propuesta de valor B2B: qué es, cómo escribirla y ejemplos" }],
     },
     {
       type: "p",
