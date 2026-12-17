@@ -7,6 +7,7 @@ export const embudoDeVentasB2b: Post = {
     "Qué es un embudo de ventas B2B, cuáles son sus etapas (de prospecto a cliente), qué métricas medir en cada una, cómo calcular cuántos leads necesitás para tu objetivo de ventas y cómo detectar dónde se pierden oportunidades.",
   category: "Estrategia comercial",
   date: "2026-12-09",
+  updated: "2026-12-17",
   readingMinutes: 8,
   answer:
     "Un embudo de ventas B2B es el recorrido que hace una empresa desde que es un prospecto que encaja con tu cliente ideal hasta que se convierte en cliente: prospecto, lead, lead calificado (MQL o SQL), reunión, oportunidad, propuesta y cierre. Medir cuántas empresas pasan de una etapa a la siguiente permite saber cuántos leads necesitás para cumplir tu objetivo de ventas y detectar en qué etapa se pierden las oportunidades.",
@@ -65,7 +66,10 @@ export const embudoDeVentasB2b: Post = {
     },
     {
       type: "links",
-      items: [{ href: "/blog/metricas-marketing-b2b-roi", label: "Cómo medir el marketing B2B: métricas y ROI" }],
+      items: [
+        { href: "/blog/metricas-marketing-b2b-roi", label: "Cómo medir el marketing B2B: métricas y ROI" },
+        { href: "/blog/ciclo-de-ventas-b2b", label: "Ciclo de ventas B2B: cuánto dura y cómo acortarlo" },
+      ],
     },
     { type: "h2", text: "Cómo calcular cuántos leads necesitás" },
     {
