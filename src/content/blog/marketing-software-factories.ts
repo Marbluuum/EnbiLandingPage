@@ -7,6 +7,7 @@ export const marketingSoftwareFactories: Post = {
     "Cómo hacer marketing para una software factory o empresa de desarrollo a medida: especialización, propuesta de valor, casos de éxito, contenido técnico traducido a negocio y prospección.",
   category: "Marketing B2B",
   date: "2026-11-10",
+  updated: "2026-12-18",
   readingMinutes: 7,
   answer:
     "El marketing para una software factory funciona cuando la empresa deja de presentarse como “desarrollamos software a medida” y se especializa en una industria o tipo de problema, lo explica en términos de negocio, lo respalda con casos de éxito concretos y lo difunde con contenido del equipo, LinkedIn y prospección dirigida a decisores de su cliente ideal.",
@@ -86,6 +87,7 @@ export const marketingSoftwareFactories: Post = {
       items: [
         { href: "/blog/como-conseguir-clientes-software-factory", label: "Cómo conseguir clientes para una software factory sin depender de referidos" },
         { href: "/blog/account-based-marketing-abm", label: "Account-Based Marketing (ABM) para empresas de tecnología" },
+        { href: "/blog/caso-de-exito-software-factory-colombia", label: "Caso: una software factory de Colombia cerró USD 58.000 en 2 meses" },
       ],
     },
     { type: "h2", text: "Errores comunes en el marketing de software factories" },
