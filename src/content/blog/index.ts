@@ -12,6 +12,7 @@ import { comoHacerProspeccion } from "./como-hacer-prospeccion";
 import { convertirUsuariosClientesSaas } from "./convertir-usuarios-clientes-saas";
 import { costoRoiGeneracionLeads } from "./costo-roi-generacion-leads";
 import { casoSoftwareFactoryColombia } from "./caso-software-factory-colombia";
+import { leadScoringB2b } from "./lead-scoring-b2b";
 import { cicloDeVentasB2b } from "./ciclo-de-ventas-b2b";
 import { embudoDeVentasB2b } from "./embudo-de-ventas-b2b";
 import { propuestaDeValorB2b } from "./propuesta-de-valor-b2b";
@@ -54,6 +55,7 @@ export const newPosts: Post[] = [
   accountBasedMarketing,
   metricasMarketingB2b,
   // Generación de leads, prospección y ventas
+  leadScoringB2b,
   casoSoftwareFactoryColombia,
   cicloDeVentasB2b,
   objecionesVentasB2b,

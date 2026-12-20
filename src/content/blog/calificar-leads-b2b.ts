@@ -7,6 +7,7 @@ export const calificarLeadsB2b: Post = {
     "Qué es la calificación de leads B2B, cómo funcionan los métodos BANT, CHAMP y MEDDIC, cuál conviene a una empresa de tecnología y qué preguntas hacer antes de agendar una reunión.",
   category: "Estrategia comercial",
   date: "2026-11-13",
+  updated: "2026-12-20",
   readingMinutes: 8,
   answer:
     "Calificar un lead B2B es confirmar, antes de invertir tiempo comercial, que la empresa tiene un problema que resolvés, intención y presupuesto para resolverlo, y que estás hablando con quien influye en la decisión. Los métodos más usados son BANT (presupuesto, autoridad, necesidad y tiempos), CHAMP (empieza por los desafíos del cliente) y MEDDIC, más completo y pensado para ventas complejas con varios decisores.",
@@ -29,7 +30,10 @@ export const calificarLeadsB2b: Post = {
     },
     {
       type: "links",
-      items: [{ href: "/blog/generacion-de-leads-b2b", label: "Generación de leads B2B: qué es un MQL, un SQL y cómo funciona el proceso" }],
+      items: [
+        { href: "/blog/generacion-de-leads-b2b", label: "Generación de leads B2B: qué es un MQL, un SQL y cómo funciona el proceso" },
+        { href: "/blog/lead-scoring-b2b", label: "Lead scoring B2B: qué es y cómo armar un modelo simple" },
+      ],
     },
     { type: "h2", text: "BANT: el método clásico" },
     {
