@@ -7,7 +7,7 @@ export const metricasMarketingB2b: Post = {
     "Qué métricas de marketing B2B importan en una empresa de tecnología, cómo calcular el costo por reunión, el CAC y el ROI, y cómo armar un tablero simple que conecte marketing con ventas.",
   category: "Marketing B2B",
   date: "2026-11-10",
-  updated: "2026-11-28",
+  updated: "2026-12-21",
   readingMinutes: 7,
   answer:
     "Para medir el marketing B2B en una empresa de tecnología hay que seguir el embudo completo, no solo métricas de alcance: cuentas alcanzadas, respuestas, reuniones calificadas, oportunidades, clientes ganados e ingresos. Con esos datos se calculan el costo por reunión, el costo de adquisición de clientes (CAC) y el retorno de la inversión (ROI = ingresos atribuibles menos inversión, dividido por la inversión).",
@@ -61,6 +61,10 @@ export const metricasMarketingB2b: Post = {
     {
       type: "p",
       text: "Inversión total en marketing y ventas dividida por la cantidad de clientes nuevos del período. Se compara con el valor que aporta un cliente durante toda la relación (LTV) para saber si el crecimiento es rentable.",
+    },
+    {
+      type: "links",
+      items: [{ href: "/blog/cac-y-ltv-b2b", label: "CAC y LTV en B2B: cómo calcularlos, con un ejemplo" }],
     },
     { type: "h3", text: "ROI del marketing" },
     {
