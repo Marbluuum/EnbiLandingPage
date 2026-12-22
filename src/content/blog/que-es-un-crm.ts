@@ -7,6 +7,7 @@ export const queEsUnCrm: Post = {
     "Qué es un CRM y para qué sirve en ventas B2B, qué funciones necesita una empresa de tecnología, CRM con WhatsApp, diferencias con un ERP y cómo elegir entre HubSpot, Pipedrive, Salesforce, Zoho u Odoo.",
   category: "Estrategia comercial",
   date: "2026-11-15",
+  updated: "2026-12-22",
   readingMinutes: 9,
   answer:
     "Un CRM (Customer Relationship Management) es un sistema donde una empresa registra y gestiona sus contactos, oportunidades de venta y conversaciones con clientes. Sirve para que ninguna oportunidad se pierda por falta de seguimiento, para saber en qué etapa está cada negocio y para medir el proceso comercial. En una empresa B2B de tecnología, el CRM es la base sobre la que funcionan la prospección, el seguimiento y los reportes de ventas.",
@@ -41,7 +42,10 @@ export const queEsUnCrm: Post = {
     },
     {
       type: "links",
-      items: [{ href: "/blog/metricas-marketing-b2b-roi", label: "Cómo medir el marketing B2B: métricas y ROI" }],
+      items: [
+        { href: "/blog/pipeline-de-ventas-b2b", label: "Pipeline de ventas B2B: etapas y cómo gestionarlo" },
+        { href: "/blog/metricas-marketing-b2b-roi", label: "Cómo medir el marketing B2B: métricas y ROI" },
+      ],
     },
     { type: "h2", text: "CRM vs. ERP: en qué se diferencian" },
     {
