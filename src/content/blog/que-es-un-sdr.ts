@@ -7,6 +7,7 @@ export const queEsUnSdr: Post = {
     "Qué es un SDR y qué hace en ventas B2B: funciones del día a día, habilidades, métricas, diferencia entre SDR, BDR y Account Executive, y cuándo conviene tener SDRs propios o tercerizar la prospección.",
   category: "Prospección",
   date: "2026-12-04",
+  updated: "2026-12-26",
   readingMinutes: 7,
   answer:
     "Un SDR (Sales Development Representative o representante de desarrollo de ventas) es la persona del equipo comercial que se encarga de generar oportunidades: investiga empresas del cliente ideal, contacta a sus decisores por email, LinkedIn o teléfono, conversa, califica el interés y agenda reuniones para el vendedor que cierra (Account Executive). No vende el producto: crea las conversaciones que después se convierten en ventas.",
@@ -108,7 +109,10 @@ export const queEsUnSdr: Post = {
     },
     {
       type: "links",
-      items: [{ href: "/blog/agencia-de-generacion-de-leads-vs-sdr-interno", label: "Agencia de generación de leads o equipo SDR interno: qué conviene" }],
+      items: [
+        { href: "/blog/agencia-de-generacion-de-leads-vs-sdr-interno", label: "Agencia de generación de leads o equipo SDR interno: qué conviene" },
+        { href: "/blog/playbook-de-ventas-b2b", label: "Playbook de ventas B2B: qué incluir y cómo armarlo" },
+      ],
     },
     {
       type: "p",
