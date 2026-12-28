@@ -7,6 +7,7 @@ export const comoHacerProspeccion: Post = {
     "Guía práctica para hacer prospección de clientes B2B: definir a quién contactar, armar la lista, investigar cada empresa, escribir el primer mensaje, llamar en frío, hacer seguimiento y agendar reuniones. Con ejemplos para empresas de tecnología.",
   category: "Prospección",
   date: "2026-11-18",
+  updated: "2026-12-28",
   readingMinutes: 9,
   answer:
     "Para hacer prospección de clientes B2B hay que seguir siete pasos: definir el cliente ideal y los cargos que deciden, armar una lista de empresas que encajen, investigar cada cuenta, escribir un primer mensaje corto sobre un problema concreto, contactar por varios canales (email, LinkedIn y teléfono), hacer entre tres y cinco seguimientos que aporten algo nuevo, y calificar el interés antes de agendar la reunión. Medir cada paso permite saber qué ajustar.",
@@ -33,7 +34,10 @@ export const comoHacerProspeccion: Post = {
     },
     {
       type: "links",
-      items: [{ href: "/blog/que-es-un-icp-perfil-de-cliente-ideal", label: "Qué es un ICP (perfil de cliente ideal) y cómo definirlo" }],
+      items: [
+        { href: "/blog/que-es-un-icp-perfil-de-cliente-ideal", label: "Qué es un ICP (perfil de cliente ideal) y cómo definirlo" },
+        { href: "/blog/como-llegar-a-los-decisores-b2b", label: "Cómo llegar a los decisores en ventas B2B" },
+      ],
     },
     { type: "h2", text: "Paso 2: Armá la lista de empresas y contactos" },
     {
