@@ -7,6 +7,7 @@ export const casoSoftwareFactoryColombia: Post = {
     "Caso de éxito de ENBI: cómo una software factory de Colombia pasó de depender de referidos a cerrar más de USD 58.000 en ventas en sus primeros dos meses con un sistema de prospección B2B.",
   category: "Generación de leads",
   date: "2026-12-18",
+  updated: "2027-01-01",
   readingMinutes: 6,
   answer:
     "Una software factory de Colombia que dependía de los referidos para conseguir proyectos cerró más de USD 58.000 en ventas en los primeros dos meses de trabajo con ENBI. El resultado salió de un sistema de prospección B2B: definir el cliente ideal, armar listas de empresas y decisores, contactarlos por email y LinkedIn con mensajes sobre su problema, y que un equipo humano conversara y calificara a cada interesado antes de agendar la reunión con el equipo comercial.",
@@ -112,6 +113,7 @@ export const casoSoftwareFactoryColombia: Post = {
       type: "links",
       title: "Seguí leyendo",
       items: [
+        { href: "/blog/caso-de-exito-inzaiq", label: "Caso InzaiQ: 3 clientes nuevos en poco más de un mes" },
         { href: "/casos-de-exito", label: "Casos de éxito de ENBI" },
         { href: "/servicios/generacion-de-leads-b2b", label: "Servicio de generación de leads B2B" },
       ],
